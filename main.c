@@ -1,39 +1,116 @@
 #include <stdio.h>
 
 // STANDART
-int rem(int a,int b) {
+int negation() {
+    int a;
+    printf("Enter number: ");
+    scanf("%d",&a);
+    int res=-(a);
+    printf("Negation = %d\n",res);
+}
+
+int min() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
+    if (a>b) {
+        printf("Minimum = %d\n",b);
+    } else {
+        printf("Minimum = %d\n",a);
+    }
+}
+
+int max() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
+    if (a>b) {
+        printf("Maximum = %d\n",a);
+    } else {
+        printf("Maximum = %d\n",b);
+    }
+}
+
+double reciprocal() {
+    int a;
+    printf("Enter number: ");
+    scanf("%d",&a);
+    double res=1.0/a;
+    printf("Negation = %f\n",res);
+}
+
+int rem() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
     int res=a%b;
-    printf("Remainder = %f", res);
+    printf("Remainder = %d\n", res);
 }
 
-double percentage_from_num(double a,double b) {
+double percentage_from_num() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
     double res=a/100*b;
-    printf("Percentage = %f", res);
+    printf("Percentage = %f\n", res);
 }
 
-double get_percentage(double a,double b) {
+double get_percentage() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
     double res=(a/b)*100;
-    printf("Percentage = %f%", res);
+    printf("Percentage = %f\n", res);
 }
 
-double sum(double a,double b) {
+double sum() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
     double res=a+b;
-    printf("Addition = %f", res);
+    printf("Addition = %f\n", res);
 }
 
-double div(double a,double b) {
-    double res=a-b;
-    printf("Division = %f", res);
-}
-
-double mul(double a,double b) {
-    double res=a*b;
-    printf("Multiplication = %f", res);
-}
-
-double sub(double a,double b) {
+double div() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
     double res=a/b;
-    printf("Substraction = %f", res);
+    printf("Division = %f\n", res);
+}
+
+double mul() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
+    double res=a*b;
+    printf("Multiplication = %f\n", res);
+}
+
+double sub() {
+    int a,b;
+    printf("Enter first number: ");
+    scanf("%d",&a);
+    printf("Enter second number: ");
+    scanf("%d",&b);
+    double res=a-b;
+    printf("Substraction = %f\n", res);
 }
 // END OF STANDART
 long long my_pow(double a,double b) {
@@ -99,14 +176,68 @@ double my_log(double a) {
 
 int main() {
     printf("   STANDART\n");
-    printf("1. Addition\n");
-    printf("2. Substraction\n");
-    printf("3. Multiplication\n");
-    printf("4. Division\n");
-    printf("5. Remainder\n");
-    printf("6. Percentage \n");
-    printf("7. Negation (in work)\n");
-    printf("8. Reciprocal (in work)\n");;
+    printf("1.  Addition\n");
+    printf("2.  Substraction\n");
+    printf("3.  Multiplication\n");
+    printf("4.  Division\n");
+    printf("5.  Remainder\n");
+    printf("6.  Percentage \n");
+    printf("7.  Negation \n");
+    printf("8.  Reciprocal (in work)\n");
+    printf("9.  Minimum\n");
+    printf("10. Maximum\n");
+
+    int user_choice;
+    while (1) {
+        printf("Select an option: ");
+        scanf("%d",&user_choice);
+
+        switch (user_choice)
+        {
+        case 1:
+            sum();
+            break;
+        case 2:
+            sub();
+            break;
+        case 3:
+            mul();
+            break;
+        case 4:
+            div();
+            break;
+        case 5:
+            rem();
+            break;
+        case 6:
+            int percentage_choice;
+            printf("1.Get percentage from number\n");
+            printf("2.Percentage");
+            printf("\nSelect an option: ");
+            scanf("%d",&percentage_choice);
+            if (percentage_choice==1) {
+                percentage_from_num();
+            } else if (percentage_choice==2) {
+                get_percentage();
+            } else {
+                printf("ERROR\n");
+                break;
+            }
+            break;
+        case 7:
+            negation();
+            break;
+        case 8:
+            reciprocal();
+            break;
+        case 9:
+            min();
+            break;
+        case 10:
+            max();
+            break;
+        }
+    }
 
     return 0;
 }
