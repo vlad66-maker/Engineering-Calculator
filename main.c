@@ -3,7 +3,7 @@
 // STANDART
 int rem(int a,int b) {
     int res=a%b;
-    printf("result = %f", res);
+    printf("Remainder = %f", res);
 }
 
 double percentage_from_num(double a,double b) {
