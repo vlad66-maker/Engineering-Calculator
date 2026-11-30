@@ -11,7 +11,7 @@ int negation() {
 
 int min() {
     int a,b;
-    printf("Enter first number: ");
+    printf("Enter first number: "); 
     scanf("%d",&a);
     printf("Enter second number: ");
     scanf("%d",&b);
@@ -113,6 +113,7 @@ double sub() {
     printf("Substraction = %f\n", res);
 }
 // END OF STANDART
+// POWER AND ROOT
 long long my_pow(double a,double b) {
     double result=1;
     int i=0;
@@ -124,7 +125,10 @@ long long my_pow(double a,double b) {
     printf("result: %f\n", result);
 }
 
-double my_sqrt(double a) {
+double my_sqrt() {
+    int a;
+    printf("Enter number: ");
+    scanf("%d",&a);
     if (a<0) {
         return -1;
     }
@@ -148,8 +152,29 @@ double my_sqrt(double a) {
         }
         guess=next_guess;
     }
-    printf("sqrt(%f) = %f\n", a, guess);
+    printf("Square Root of %d = %f\n", a, guess);
 }
+
+double my_cbrt() {
+    int a;
+    printf("Enter number: ");
+    scanf("%d", &a);
+
+    if (a == 0) {
+        printf("The cube root of 0 = 0.000000\n");
+        return 0.0;
+    }
+
+    double x = a; // начальное приближение
+    for (int i = 0; i < 30; i++) {
+        x = (2.0 * x + a / (x * x)) / 3.0;
+    }
+
+    printf("The cube root of %d = %f\n", a, x);
+    return x;
+}
+
+//END OF POWER AND ROOT
 
 double my_log(double a) {
     int k=0;
@@ -175,15 +200,15 @@ double my_log(double a) {
 }
 
 int main() {
-    printf("   STANDART\n");
-    printf("1.  Addition\n");
-    printf("2.  Substraction\n");
-    printf("3.  Multiplication\n");
+    printf("     STANDART         POWER AND ROOT\n");
+    printf("1.  Addition           11. Square Root\n");
+    printf("2.  Substraction       12. Cube Root\n");
+    printf("3.  Multiplication     \n");
     printf("4.  Division\n");
     printf("5.  Remainder\n");
     printf("6.  Percentage \n");
     printf("7.  Negation \n");
-    printf("8.  Reciprocal (in work)\n");
+    printf("8.  Reciprocal \n");
     printf("9.  Minimum\n");
     printf("10. Maximum\n");
 
@@ -235,6 +260,12 @@ int main() {
             break;
         case 10:
             max();
+            break;
+        case 11:
+            my_sqrt();
+            break;
+        case 12:
+            my_cbrt();
             break;
         }
     }
