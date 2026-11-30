@@ -3,114 +3,125 @@
 // STANDART
 int negation() {
     int a;
-    printf("Enter number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
     int res=-(a);
-    printf("Negation = %d\n",res);
+
+    printf("\033[93mNegation = %d\n\033[0m",res);
 }
 
 int min() {
     int a,b;
-    printf("Enter first number: "); 
+    printf("\033[30mEnter first number: \033[0m"); 
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
+
     if (a>b) {
-        printf("Minimum = %d\n",b);
+        printf("\033[93mMinimum = %d\n\033[0m",b);
     } else {
-        printf("Minimum = %d\n",a);
+        printf("\033[93mMinimum = %d\n\033[0m",a);
     }
 }
 
 int max() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
+
     if (a>b) {
-        printf("Maximum = %d\n",a);
+        printf("\033[93mMaximum = %d\n\033[0m",a);
     } else {
-        printf("Maximum = %d\n",b);
+        printf("\033[93mMaximum = %d\n\033[0m",b);
     }
 }
 
 double reciprocal() {
     int a;
-    printf("Enter number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
     double res=1.0/a;
-    printf("Negation = %f\n",res);
+
+    printf("\033[93mNegation = %f\n\033[0m",res);
 }
 
 int rem() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
     int res=a%b;
-    printf("Remainder = %d\n", res);
+
+    printf("\033[93mRemainder = %d\n\033[0m", res);
 }
 
 double percentage_from_num() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
     double res=a/100*b;
-    printf("Percentage = %f\n", res);
+
+    printf("\033[93mPercentage = %f\n\033[0m", res);
 }
 
 double get_percentage() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
     double res=(a/b)*100;
-    printf("Percentage = %f\n", res);
+
+    printf("\033[93mPercentage = %f\n\033[0m", res);
 }
 
 double sum() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
     double res=a+b;
-    printf("Addition = %f\n", res);
+
+    printf("\033[93mAddition = %f\n\033[0m", res);
 }
 
 double div() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
     double res=a/b;
-    printf("Division = %f\n", res);
+
+    printf("\033[93mDivision = %f\n\033[0m", res);
 }
 
 double mul() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
     double res=a*b;
-    printf("Multiplication = %f\n", res);
+
+    printf("\033[93mMultiplication = %f\n\033[0m", res);
 }
 
 double sub() {
     int a,b;
-    printf("Enter first number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
-    printf("Enter second number: ");
+    printf("\033[30mEnter second number: \033[0m");
     scanf("%d",&b);
     double res=a-b;
-    printf("Substraction = %f\n", res);
+
+    printf("\033[93mSubstraction = %f\n\033[0m", res);
 }
 // END OF STANDART
 // POWER AND ROOT
@@ -122,17 +133,16 @@ long long my_pow(double a,double b) {
         result*=a;
         i++;
     }
-    printf("result: %f\n", result);
+    printf("\033[93mresult: %f\n\033[0m", result);
 }
 
 double my_sqrt() {
     int a;
-    printf("Enter number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d",&a);
     if (a<0) {
         return -1;
     }
-
     if (a==0) {
         return 0;
     }
@@ -152,16 +162,16 @@ double my_sqrt() {
         }
         guess=next_guess;
     }
-    printf("Square Root of %d = %f\n", a, guess);
+    printf("\033[93mSquare Root of %d = %f\n\033[0m", a, guess);
 }
 
 double my_cbrt() {
     int a;
-    printf("Enter number: ");
+    printf("\033[30mEnter first number: \033[0m");
     scanf("%d", &a);
 
     if (a == 0) {
-        printf("The cube root of 0 = 0.000000\n");
+        printf("\033[93mThe cube root of 0 = 0.000000\n\033[0m");
         return 0.0;
     }
 
@@ -170,7 +180,7 @@ double my_cbrt() {
         x = (2.0 * x + a / (x * x)) / 3.0;
     }
 
-    printf("The cube root of %d = %f\n", a, x);
+    printf("\033[93mThe cube root of %d = %f\n\033[0m", a, x);
     return x;
 }
 
@@ -196,25 +206,25 @@ double my_log(double a) {
         n+=2;
     }
     double res=2*sum+k;
-    printf("result = %f\n", res);
+    printf("\033[93mmresult = %f\n\033[0m", res);
 }
 
 int main() {
-    printf("     STANDART         POWER AND ROOT\n");
-    printf("1.  Addition           11. Square Root\n");
-    printf("2.  Substraction       12. Cube Root\n");
-    printf("3.  Multiplication     \n");
-    printf("4.  Division\n");
-    printf("5.  Remainder\n");
-    printf("6.  Percentage \n");
-    printf("7.  Negation \n");
-    printf("8.  Reciprocal \n");
-    printf("9.  Minimum\n");
-    printf("10. Maximum\n");
+    printf("\033[36m     STANDART         POWER AND ROOT\033[0m\n");
+    printf("\033[32m1.  Addition           11. Square Root\033[0m\n");
+    printf("\033[32m2.  Substraction       12. Cube Root\033[0m\n");
+    printf("\033[32m3.  Multiplication     \033[0m\n");
+    printf("\033[32m4.  Division\033[0m\n");
+    printf("\033[32m5.  Remainder\033[0m\n");
+    printf("\033[32m6.  Percentage\033[0m\n");
+    printf("\033[32m7.  Negation\033[0m\n");
+    printf("\033[32m8.  Reciprocal\033[0m\n");
+    printf("\033[32m9.  Minimum\033[0m\n");
+    printf("\033[32m10. Maximum\033[0m\n");
 
     int user_choice;
     while (1) {
-        printf("Select an option: ");
+        printf("\033[35mSelect an option: \033[0m");
         scanf("%d",&user_choice);
 
         switch (user_choice)
@@ -245,7 +255,7 @@ int main() {
             } else if (percentage_choice==2) {
                 get_percentage();
             } else {
-                printf("ERROR\n");
+                printf("\033[31mERROR\033[0m\n");
                 break;
             }
             break;
